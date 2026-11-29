@@ -169007,3 +169007,53 @@ latitud,longitud,nn,tipo,empresa,partido,localidad,subestacion,alimentador,afect
 -34.6933,-58.4279,21,baja,Edesur,Lanus,Lanus,,,21,,2026-11-29,03:35:54
 -34.8111,-58.4289,21,baja,Edesur,Lomas De Zamora,Lomas De Zamora,,,1,,2026-11-29,03:35:54
 -34.8163,-58.2327,21,baja,Edesur,Florencio Varela,Bosques,,,22,,2026-11-29,03:35:54
+-34.626691169,-58.426787249,11,media,Edesur,Capital Rp,Boedo,Independencia,R:020-3-35/020-3-35,401,2026-11-29 20:00,2026-11-29,14:01:23
+-34.626696083,-58.426820805,11,media,Edesur,Capital Rp,Boedo,Independencia,R:020-3-35/020-3-35,396,2026-11-29 20:00,2026-11-29,14:01:23
+-34.807171994,-58.350220527,11,media,Edesur,Almirante Brown,Claypole,Rafael Calzada,R:189-1-11/189-1-11,391,2026-11-29 18:00,2026-11-29,14:01:23
+-34.812428221,-58.350778168,11,media,Edesur,Almirante Brown,Claypole,Rafael Calzada,R:189-1-11/189-1-11,589,2026-11-29 18:00,2026-11-29,14:01:23
+-34.809174044,-58.353459765,11,media,Edesur,Almirante Brown,Claypole,Rafael Calzada,R:189-1-11/189-1-11,219,2026-11-29 18:00,2026-11-29,14:01:23
+-34.810379510,-58.217423168,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,328,2026-11-29 13:56,2026-11-29,14:01:23
+-34.812497193,-58.218599763,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,121,2026-11-29 13:56,2026-11-29,14:01:23
+-34.807914266,-58.220316519,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,13,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808123273,-58.219640585,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,13,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808923383,-58.216602722,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,14,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808950474,-58.215389855,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,18,2026-11-29 13:56,2026-11-29,14:01:23
+-34.807607445,-58.222826106,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,31,2026-11-29 13:56,2026-11-29,14:01:23
+-34.807854161,-58.221659335,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,28,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808107360,-58.220457445,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,14,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808270027,-58.219690472,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,14,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808441808,-58.218880795,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,13,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808845822,-58.217454205,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,8,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809231059,-58.216410364,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,11,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809337052,-58.216128561,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,10,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809714819,-58.215138757,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,14,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808790401,-58.220587180,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,28,2026-11-29 13:56,2026-11-29,14:01:23
+-34.808932317,-58.219894791,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,21,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809452877,-58.218157702,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,14,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809281894,-58.218052548,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,3,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809727570,-58.218305585,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,24,2026-11-29 13:56,2026-11-29,14:01:23
+-34.809442125,-58.216905354,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,17,2026-11-29 13:56,2026-11-29,14:01:23
+-34.810228783,-58.216090822,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,11,2026-11-29 13:56,2026-11-29,14:01:23
+-34.810512688,-58.216246529,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,5,2026-11-29 13:56,2026-11-29,14:01:23
+-34.807995571,-58.220980380,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,10,2026-11-29 13:56,2026-11-29,14:01:23
+-34.810812851,-58.216415755,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,5,2026-11-29 13:56,2026-11-29,14:01:23
+-34.814184975,-58.219764020,11,media,Edesur,Florencio Varela,Bosques,Bosques,R:185-2-23/185-2-23,266,2026-11-29 13:56,2026-11-29,14:01:23
+-34.464351694,-58.919666529,12,media,Edenor,Pilar,Pilar,S/D,R:Manzone/257-Tr2/257-5523,177,Sin Datos,2026-11-29,14:01:23
+-34.463461322,-58.917643432,12,media,Edenor,Pilar,Pilar,S/D,R:Manzone/257-Tr2/257-5523,115,Sin Datos,2026-11-29,14:01:23
+-34.273909103,-58.631289417,12,media,Edenor,Tigre,Delta 1Ra Seccion (Ti),S/D,R:Tigre/153-Tr2/153-5526,6,Sin Datos,2026-11-29,14:01:23
+-34.384294230,-58.761141466,12,media,Edenor,Escobar,Ingeniero Maschwitz,S/D,R:Maschwitz/154-Tr2/154-5525,50,2026-11-29 13:00,2026-11-29,14:01:23
+-34.584762827,-58.750895990,12,media,Edenor,Moreno,Trujui,S/D,R:Trujui/364-Tr1/364-5546,241,2026-11-29 14:00,2026-11-29,14:01:23
+-34.5973,-58.3957,21,baja,Edesur,Capital,Recoleta,,,33,,2026-11-29,14:01:23
+-34.7011,-58.2867,21,baja,Edesur,Quilmes,Bernal,,,3,,2026-11-29,14:01:23
+-34.7997,-58.3153,21,baja,Edesur,Florencio Varela,Florencio Varela,,,7,,2026-11-29,14:01:23
+-34.6644,-58.3684,21,baja,Edesur,Avellaneda,Avellaneda,,,71,,2026-11-29,14:01:23
+-34.6413,-58.5264,21,baja,Edesur,Capital,Liniers,,,8,,2026-11-29,14:01:23
+-34.7523,-58.4461,21,baja,Edesur,Lomas De Zamora,Ingeniero Budge,,,46,,2026-11-29,14:01:23
+-34.6131,-58.418,21,baja,Edesur,Capital,Almagro,,,13,,2026-11-29,14:01:23
+-34.6221,-58.52,21,baja,Edesur,Capital,Villa Real,,,17,,2026-11-29,14:01:23
+-34.688,-58.3463,21,baja,Edesur,Avellaneda,Sarandi,,,24,,2026-11-29,14:01:23
+-34.6681,-58.3997,21,baja,Edesur,Avellaneda,Piñeyro,,,18,,2026-11-29,14:01:23
+-34.6935,-58.4278,21,baja,Edesur,Lanus,Lanus,,,15,,2026-11-29,14:01:23
+-34.6379,-58.3609,21,baja,Edesur,Capital,La Boca,,,7,,2026-11-29,14:01:23
+-34.611,-58.4018,21,baja,Edesur,Capital,Balvanera,,,8,,2026-11-29,14:01:23
+-34.6674,-58.4017,21,baja,Edesur,Lanus,Valentin Alsina,,,1,,2026-11-29,14:01:23
