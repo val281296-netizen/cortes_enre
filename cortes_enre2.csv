@@ -169992,3 +169992,44 @@ latitud,longitud,nn,tipo,empresa,partido,localidad,subestacion,alimentador,afect
 -34.7943,-58.311,21,baja,Edesur,Florencio Varela,Florencio Varela,,,2,,2026-12-16,02:52:11
 -34.657,-58.4107,21,baja,Edesur,Capital,Nueva Pompeya,,,6,,2026-12-16,02:52:11
 -34.6656,-58.5059,21,baja,Edesur,Capital,Mataderos,,,12,,2026-12-16,02:52:11
+-34.905318141,-58.375090023,11,media,Edesur,Pte Peron,Los Pinos,Glew,R:277-2-26/277-2-26,295,Sin Datos,2026-12-16,14:07:26
+-34.908449419,-58.374991325,11,media,Edesur,Pte Peron,La Haya,Glew,R:277-2-26/277-2-26,238,Sin Datos,2026-12-16,14:07:26
+-34.911928920,-58.379372415,11,media,Edesur,Pte Peron,La Haya,Glew,R:277-2-26/277-2-26,102,Sin Datos,2026-12-16,14:07:26
+-34.628196853,-58.378121505,11,media,Edesur,Capital Rp,Constitucion,Constitucion,R:124-2-24/124-2-24,303,2026-12-16 13:38,2026-12-16,14:07:26
+-34.628213799,-58.378148728,11,media,Edesur,Capital Rp,Constitucion,Constitucion,R:124-2-24/124-2-24,11,2026-12-16 13:38,2026-12-16,14:07:26
+-34.629103219,-58.379815493,11,media,Edesur,Capital Rp,Constitucion,Constitucion,R:124-2-24/124-2-24,44,2026-12-16 13:38,2026-12-16,14:07:26
+-34.628158364,-58.380207194,11,media,Edesur,Capital Rp,Constitucion,Constitucion,R:124-2-24/124-2-24,4,2026-12-16 13:38,2026-12-16,14:07:26
+-34.628105318,-58.378136555,11,media,Edesur,Capital Rp,Constitucion,Constitucion,R:124-2-24/124-2-24,1,2026-12-16 13:38,2026-12-16,14:07:26
+-34.628595042,-58.381474267,11,media,Edesur,Capital Rp,Constitucion,Constitucion,R:124-2-24/124-2-24,2,2026-12-16 13:38,2026-12-16,14:07:26
+-34.882053255,-58.491072538,11,media,Edesur,Esteban Echeverria,Canning Ee,Echeverria,R:083-2-21/083-2-21,64,2026-12-16 18:00,2026-12-16,14:07:26
+-34.880092552,-58.487047541,11,media,Edesur,Esteban Echeverria,Canning Ee,Echeverria,R:083-2-21/083-2-21,180,2026-12-16 18:00,2026-12-16,14:07:26
+-34.880836438,-58.483946414,11,media,Edesur,Esteban Echeverria,Canning Ee,Echeverria,R:083-2-21/083-2-21,1,2026-12-16 18:00,2026-12-16,14:07:26
+-34.878326931,-58.485797689,11,media,Edesur,Esteban Echeverria,Canning Ee,Echeverria,R:083-2-21/083-2-21,149,2026-12-16 18:00,2026-12-16,14:07:26
+-34.880503293,-58.484186704,11,media,Edesur,Esteban Echeverria,Canning Ee,Echeverria,R:083-2-21/083-2-21,1,2026-12-16 18:00,2026-12-16,14:07:26
+-34.733252745,-58.396767829,11,media,Edesur,Lanus,Remedios De Escalada,Escalada,R:087-2-2526/087-2-2526,163,2026-12-16 12:49,2026-12-16,14:07:26
+-34.614500063,-58.492912760,11,media,Edesur,Capital Gp,Villa Sta. Rita,Luro,R:038-2-27/038-2-27,436,2026-12-16 14:04,2026-12-16,14:07:26
+-34.588733411,-58.393282026,11,media,Edesur,Capital Rp,Recoleta,Parana,R:117-2-22/117-2-22,18,2026-12-16 12:30,2026-12-16,14:07:26
+-34.588848857,-58.391953457,11,media,Edesur,Capital Rp,Recoleta,Parana,R:117-2-22/117-2-22,406,2026-12-16 12:30,2026-12-16,14:07:26
+-34.503767926,-58.711884352,12,media,Edenor,Malvinas Argentinas,Los Polvorines,S/D,R:Nogues/159-Tr1/159-5515,286,Sin Datos,2026-12-16,14:07:26
+-34.474417811,-58.764545563,12,media,Edenor,Malvinas Argentinas,Tortuguitas,S/D,R:Tortuguitas/252-Tr1/252-5548,177,Sin Datos,2026-12-16,14:07:26
+-34.472472986,-58.766078015,12,media,Edenor,Malvinas Argentinas,Tortuguitas,S/D,R:Tortuguitas/252-Tr1/252-5548,124,Sin Datos,2026-12-16,14:07:26
+-34.470966179,-58.767253554,12,media,Edenor,Malvinas Argentinas,Tortuguitas,S/D,R:Tortuguitas/252-Tr1/252-5548,309,Sin Datos,2026-12-16,14:07:26
+-34.381279277,-58.800370079,12,media,Edenor,Escobar,Escobar,S/D,R:Matheu/51-Tr4/51-5482/4-5523,20,2026-12-16 13:00,2026-12-16,14:07:26
+-34.7831,-58.2454,21,baja,Edesur,Berazategui,Berazategui,,,16,,2026-12-16,14:07:26
+-34.7524,-58.4172,21,baja,Edesur,Lomas De Zamora,Lomas De Zamora,,,9,,2026-12-16,14:07:26
+-34.6544,-58.5041,21,baja,Edesur,Capital,Mataderos,,,23,,2026-12-16,14:07:26
+-34.7849,-58.3235,21,baja,Edesur,Almirante Brown,San Francisco Solano,,,1,,2026-12-16,14:07:26
+-34.6559,-58.4027,21,baja,Edesur,Capital,Nueva Pompeya,,,4,,2026-12-16,14:07:26
+-34.657,-58.4107,21,baja,Edesur,Capital,Nueva Pompeya,,,15,,2026-12-16,14:07:26
+-34.6313,-58.3597,21,baja,Edesur,Capital,La Boca,,,25,,2026-12-16,14:07:26
+-34.733,-58.2379,21,baja,Edesur,Quilmes,Quilmes,,,4,,2026-12-16,14:07:26
+-34.6656,-58.5059,21,baja,Edesur,Capital,Mataderos,,,16,,2026-12-16,14:07:26
+-34.6418,-58.368,21,baja,Edesur,Capital,La Boca,,,2,,2026-12-16,14:07:26
+-34.9875,-58.3783,21,baja,Edesur,San Vicente,Alejandro Korn,,,24,,2026-12-16,14:07:26
+-34.7839,-58.3696,21,baja,Edesur,Almirante Brown,Marmol,,,43,,2026-12-16,14:07:26
+-34.6787,-58.3558,21,baja,Edesur,Avellaneda,Sarandi,,,8,,2026-12-16,14:07:26
+-34.6915,-58.317,21,baja,Edesur,Avellaneda,Villa Dominico,,,6,,2026-12-16,14:07:26
+-34.6478,-58.3842,21,baja,Edesur,Capital,Barracas,,,5,,2026-12-16,14:07:26
+-34.6892,-58.4802,21,baja,Edesur,Capital,Villa Riachuelo,,,13,,2026-12-16,14:07:26
+-34.6024,-58.4052,21,baja,Edesur,Capital,Balvanera,,,10,,2026-12-16,14:07:26
+-34.6349,-58.4131,21,baja,Edesur,Capital,Boedo,,,25,,2026-12-16,14:07:26
